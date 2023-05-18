@@ -28,7 +28,7 @@ Iniciar Mininet:
 5. Iniciar la instancia de Mininet utilizando el método net.start(). Además, se debe esperar a que la inicialización se complete antes de continuar con los pasos posteriores. Para esto, se utiliza el método net.waitConnected() en la instancia de Mininet para esperar hasta que todos los nodos estén conectados correctamente.
 
 
-6. Se crea una instancia del controlador SND utilizando la clase SNDController. Se configuran los parámetros necesarios, como la dirección IP y el puerto del controlador en la máquina virtual, siendo el puerto 22 en este caso.
+6. Se crea una instancia del controlador SND utilizando la clase SNDController. Se configuran los parámetros necesarios, como la dirección IP y el puerto del controlador en la máquina virtual, siendo el puerto 22 en este caso. El puerto del controlador POX es 6633
 Iniciar el controlador.
 
 7. Se ejecuta la topología de la red y se permite la interacción con ella. Para esto, se utiliza el método CLI().
